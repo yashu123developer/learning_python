@@ -4,5 +4,6 @@ matrix = [
     [3, 6, 7]
 
 ]
-print(matrix[2][3])
-print(matrix[3][4])
+print(matrix[2][2])
+print(matrix[0][2])
+print(matrix.reverse[1])

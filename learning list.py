@@ -9,3 +9,5 @@ print(matrix[0][2])
 print(matrix[1][0])
 print(matrix[1][2])
 print(matrix[2])
+print(sorted (matrix[2]))
+

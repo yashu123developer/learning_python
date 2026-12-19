@@ -1,0 +1,6 @@
+tuple1 = (1, 2, 3, 4, 5, 2)
+tuple2 = ("red", "end", "funck")
+res = tuple1.count(2)
+print("count of 2 in tuple1:",res)
+res = tuple2.count("red")
+print("count red is declared in:",res)
